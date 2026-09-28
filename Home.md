@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mike-Aniki/ImageRotater/main/assets/banner.png" alt="ImageRotater" width="720">
+<img src="https://raw.githubusercontent.com/Mike-Aniki/ImageRotater/main/assets/addon-header.png" alt="ImageRotater" width="720">
 
 # ImageRotater User Guide
 
